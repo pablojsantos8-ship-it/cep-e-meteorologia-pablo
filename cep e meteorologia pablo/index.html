@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CEP e Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Consulta de Endereço e Clima</h1>
+
+        <div class="cep-form">
+            <label for="cep">Digite o CEP:</label>
+            <input type="text" id="cep" maxlength="8" placeholder="Ex: 01001000">
+            <button onclick="buscarDados()">Buscar</button>
+        </div>
+
+        <div id="resultado-cep" class="resultado">
+            <h3>Endereço:</h3>
+            <p><strong>Logradouro:</strong> <span id="logradouro">...</span></p>
+            <p><strong>Bairro:</strong> <span id="bairro">...</span></p>
+            <p><strong>Cidade/UF:</strong> <span id="localidade">...</span></p>
+        </div>
+
+        <div id="resultado-clima" class="resultado clima">
+            <h3>Clima em <span id="cidade-clima">...</span></h3>
+            <p><strong>Temperatura:</strong> <span id="temperatura">...</span></p>
+            <p><strong>Descrição:</strong> <span id="descricao">...</span></p>
+            <p><strong>Umidade:</strong> <span id="umidade">...</span></p>
+        </div>
+
+        <p id="mensagem-erro" class="erro"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
